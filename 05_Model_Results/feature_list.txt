@@ -1,0 +1,2 @@
+Experiment A features: totalRcs, totalUnits, rcNfsaAay, rcNfsaPhh, rcStatePhh, rcStateAap, rcStateAay, aay_share, phh_share, state_share, units_per_card, units_per_phh_card, units_per_state_card, units_per_aay_card, has_state_aap, has_state_aay, month, distCode
+Experiment B features: aay_share, phh_share, state_share, units_per_card, units_per_phh_card, units_per_state_card, units_per_aay_card, has_state_aap, has_state_aay, month, distCode

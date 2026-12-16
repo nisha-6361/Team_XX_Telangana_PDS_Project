@@ -1,0 +1,12 @@
+TELANGANA PDS MINI PROJECT - MODEL RESULTS (test months only)
+
+Experiment A: predict next-month high-load shop (threshold 604 cards)
+  Selected model (by CV F1): Random Forest
+  Accuracy 0.9959 | Precision 0.9995 | Recall 0.9833 | F1 0.9913 | ROC-AUC 0.9993
+  Baseline (same as this month): Accuracy 0.9959 | F1 0.9913
+
+Experiment B: high-load shop from composition features only (threshold 607 cards)
+  Selected model (by CV F1): Gradient Boosting
+  Accuracy 0.8140 | Precision 0.7872 | Recall 0.3333 | F1 0.4683 | ROC-AUC 0.8462
+
+Experiment C: K-Means on districts: k=2, silhouette 0.401, Davies-Bouldin 1.144
